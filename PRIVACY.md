@@ -1,8 +1,8 @@
-# Privacy Policy: zKill Overlay for EVE Online
+# Privacy Policy: ZKill Overlay
 
 *Last updated: December 10, 2026*
 
-**zKill Overlay for EVE Online** ("the app") is a free, fan-made Windows overlay that shows zKillboard and EVE ESI data next to the game. This page explains, in plain language, what the app does with information.
+**ZKill Overlay** ("the app") is a free, fan-made Windows overlay that shows zKillboard and EVE ESI data next to the game. This page explains, in plain language, what the app does with information.
 
 **Short version: the app has no accounts, no analytics, no advertising and no tracking. The developer does not run any server and never receives any data from you. Everything the app saves stays on your PC.**
 
